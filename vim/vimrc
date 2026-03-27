@@ -1,0 +1,11 @@
+set nocompatible
+
+" Core
+for file in split(glob('~/.vim/core/*.vim'), '\n')
+  execute 'source' file
+endfor
+
+" Plugins
+for file in split(glob('~/.vim/plugins/*.vim'), '\n')
+  execute 'source' file
+endfor
